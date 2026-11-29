@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic-settings
+python-jose[cryptography]
+bcrypt
+email-validator
+python-multipart
+httpx
+pytest
+tzdata
